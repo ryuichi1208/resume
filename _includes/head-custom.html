@@ -1,1 +1,4 @@
 <link rel="icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">
+{%- assign redirect_to = 'https://ryuichi1208.github.io' | append: page.url -%}
+<meta http-equiv="refresh" content="0; url={{ redirect_to }}">
+<script>location.replace({{ redirect_to | jsonify }} + location.search + location.hash);</script>
